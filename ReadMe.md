@@ -1,5 +1,51 @@
 # Wallpaper Collection
 ## Desktop Wallpapers
+<img width="1920" height="1080" alt="anime_skull" src="https://github.com/user-attachments/assets/4de57e49-a914-4d42-9125-a14dcb9fdb15" />
+<img width="1920" height="1080" alt="dragon" src="https://github.com/user-attachments/assets/c63ad086-e29c-4a61-a36f-e562d9746741" />
+<img width="2560" height="1440" alt="nord_mask" src="https://github.com/user-attachments/assets/263babb5-8da9-4d88-ad7e-adb2a422445d" />
+<img width="3440" height="1440" alt="gruvbox12" src="https://github.com/user-attachments/assets/82c73dc0-0890-428c-bbc2-2d54ec0c0b16" />
+<img width="1920" height="1080" alt="ign_planets" src="https://github.com/user-attachments/assets/88a46ac2-c97c-426a-9772-dcb845761e5b" />
+<img width="3840" height="2160" alt="Antman" src="https://github.com/user-attachments/assets/20d22b76-6c1b-47b3-b906-5a38caf20315" />
+<img width="3840" height="2160" alt="one-piece-luffy" src="https://github.com/user-attachments/assets/205c57e3-e7f7-4372-b1ac-b3c06449bbd7" />
+<img width="1920" height="1080" alt="ign_megumin_dark" src="https://github.com/user-attachments/assets/6988f8c8-691b-4626-81cd-502fc60aa896" />
+<img width="3840" height="2160" alt="war-in-space" src="https://github.com/user-attachments/assets/ac4960f1-f748-4abd-96a5-0216dbeb2181" />
+ <img width="2086" height="1567" alt="Kojiro" src="https://github.com/user-attachments/assets/3b4c59bf-4431-476a-b444-f637ae7e33ed" />
+<img width="3840" height="1793" alt="xavier-cuenca-w4-3" src="https://github.com/user-attachments/assets/db0c5311-f664-43ca-bc55-c3040688b3d0" />
+<img width="3440" height="1440" alt="yh" src="https://github.com/user-attachments/assets/414f0c00-61c8-4456-b7aa-de73deb84154" />
+<img width="7087" height="3987" alt="spider-man-miles" src="https://github.com/user-attachments/assets/662ba113-2c6c-4f31-a00b-4720d72cebcd" />
+<img width="3840" height="2160" alt="manga-samurai" src="https://github.com/user-attachments/assets/25d00e51-1541-48d8-881d-f27c11a8ef92" />
+<img width="3840" height="2160" alt="tanjiro-kamado-gruv" src="https://github.com/user-attachments/assets/5221f7ca-bc09-4b86-90cc-76809a9f4600" />
+<img width="1920" height="1200" alt="win-11" src="https://github.com/user-attachments/assets/89ef752b-f938-4d55-af2b-a8707bbfee78" />
+<img width="3840" height="1512" alt="image21" src="https://github.com/user-attachments/assets/e5d96dc9-9c0d-4f69-8f64-0ff18ccc3be4" />
+<img width="7680" height="4320" alt="wallpaper_nord_1" src="https://github.com/user-attachments/assets/c7c9a7be-ecc8-40d4-9087-aa50be4e6ba4" />
+<img width="2500" height="1406" alt="towashi" src="https://github.com/user-attachments/assets/a294a198-0ac2-48d7-bd2e-6e67ffa2c43c" />
+<img width="3840" height="2160" alt="joyboy" src="https://github.com/user-attachments/assets/8fc0a8f5-19ae-4642-8587-dadbf621f914" />
+<img width="2732" height="1536" alt="fire-skull" src="https://github.com/user-attachments/assets/23cc5d2b-1e18-45b4-9007-a2fcb939d8ec" />
+<img width="4201" height="2379" alt="gnu-linux" src="https://github.com/user-attachments/assets/9b340182-f8d8-4e12-8d6a-405bfc21b1d7" />
+<img width="2500" height="1406" alt="anime-nord" src="https://github.com/user-attachments/assets/282cda8f-b8f7-4b3d-9ae4-3991acc77a94" />
+<img width="2560" height="1440" alt="Zenless_Zone_Zero-2025_07_15-Ukinami_Yuzuha-Wonderland_Trickery" src="https://github.com/user-attachments/assets/5bcfde41-baf3-490f-80db-e0746a7ac722" />
+<img width="3440" height="1440" alt="wide-girl" src="https://github.com/user-attachments/assets/ca3f3757-b96e-45fb-bd4b-52b92540c2f0" />
+<img width="1920" height="1080" alt="husky" src="https://github.com/user-attachments/assets/275ba56f-59ed-49c4-baaf-dad42bf69e43" />
+<img width="2560" height="1440" alt="Sif" src="https://github.com/user-attachments/assets/5751d997-6ded-4816-a20e-652ca07d89b8" />
+<img width="1920" height="1080" alt="ALLqk82" src="https://github.com/user-attachments/assets/e119266d-e4e6-47c1-bc7d-7044823455d7" />
+<img width="3360" height="2100" alt="gruvbox15" src="https://github.com/user-attachments/assets/2bc1942d-a997-44f8-ad63-af73d7cd901d" />
+<img width="3440" height="1440" alt="wallhaven-vmk698" src="https://github.com/user-attachments/assets/2eb78a65-4607-410f-9dcd-2d7632613a28" />
+<img width="5120" height="2880" alt="ign_robots" src="https://github.com/user-attachments/assets/ecd13a37-15ff-4d87-b303-7cd96517853d" />
+<img width="1920" height="1080" alt="puppy" src="https://github.com/user-attachments/assets/539d6ba8-28a7-440c-a189-c21decb3bf0e" />
+<img width="1920" height="1080" alt="planets" src="https://github.com/user-attachments/assets/8b052050-c909-425e-a12a-53cb1ac62763" />
+<img width="1920" height="1080" alt="ign_farFromTomorrow" src="https://github.com/user-attachments/assets/a60f55d4-30fd-4139-b6f7-a7513acdfb4a" />
+
+<img width="1920" height="1080" alt="rockman" src="https://github.com/user-attachments/assets/1bcae816-51e1-4d4d-a98f-f408ec2ec14e" />
+<img width="3450" height="1910" alt="earth-in-space" src="https://github.com/user-attachments/assets/a8629371-cab2-4067-8889-6ebcebf91073" />
+<img width="6000" height="4000" alt="windows" src="https://github.com/user-attachments/assets/b71eb020-fa4f-4579-93f8-5c85d1f892a9" />
+<img width="8000" height="4500" alt="wano_vector" src="https://github.com/user-attachments/assets/8198a61b-897f-4c01-8d31-765f7f59dbbd" />
+<img width="3840" height="2400" alt="wallhaven" src="https://github.com/user-attachments/assets/5264cb20-2415-4a68-9a8b-aa04a95c4092" />
+<img width="3840" height="2160" alt="ign_endeavour1" src="https://github.com/user-attachments/assets/c836c98d-467a-4907-864d-36a16bd9b8e2" />
+<img width="3840" height="1600" alt="animeskull" src="https://github.com/user-attachments/assets/f49c1ab6-f864-4f19-9d7c-8c23797529a8" />
+<img width="7680" height="4320" alt="ign_astronautInTheOcean" src="https://github.com/user-attachments/assets/db9ac52b-44d9-401d-8190-1160cef189ca" />
+<img width="1920" height="1080" alt="philosophy" src="https://github.com/user-attachments/assets/bd0d2074-c9aa-47e9-bd1c-2eef28a130b4" />
+<img width="1920" height="1080" alt="gruvb_solarsys" src="https://github.com/user-attachments/assets/f5d1a3a5-71b6-40ad-b330-ef46becd95ea" />
+
 <img width="5000" height="2237" alt="wallhaven-lydkg2 - Copy" src="https://github.com/user-attachments/assets/b88f9866-7978-41de-ad87-5685644f823e" />
 <img width="1920" height="1080" alt="wallhaven-lmx11p - Copy" src="https://github.com/user-attachments/assets/7b09c4ed-d40b-46aa-bc59-2f59113053c3" />
 <img width="1920" height="1098" alt="907039 - Copy" src="https://github.com/user-attachments/assets/07b9c2dc-e917-4f96-9308-0a716fb5d705" />
